@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sổ theo dõi ban hành văn bản v2 – Trường TH\u0026THCS Ba Vì",
+  "description": "Hệ thống quản lý, cấp số tự động, tra cứu, in sổ và sao lưu văn bản hành chính trên Google Sheets và Google Drive cho Trường TH\u0026THCS Ba Vì.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
